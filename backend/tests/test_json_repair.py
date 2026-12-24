@@ -1,4 +1,4 @@
-from src.json_repair.json_repair import from_file, repair_json, loads, cli
+from src.json_repair import from_file, repair_json, loads, cli
 from unittest.mock import patch
 import os.path
 import pathlib
