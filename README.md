@@ -1,8 +1,12 @@
 # JSON Repair Web Demo
 
+**Paste broken JSON and get a valid document.**
+
+Language models and hand-edited files often produce JSON with missing quotes, trailing commas or unclosed brackets, which `json.loads` rejects. This project comes from the need to recover those documents without correcting them by hand. Its main value is a page that returns the repaired JSON together with the list of changes, on the user's own computer.
+
 **The repair library in this repository is [json_repair](https://github.com/mangiucugna/json_repair) by Stefano Baccianella, published under the MIT License.** This repository packages a copy of it with a self-contained Flask application that repairs malformed JSON in the browser.
 
-Language models and hand-edited files often produce JSON with missing quotes, trailing commas or unclosed brackets, which `json.loads` rejects. The page sends the text to a local endpoint and shows the repaired document next to the parser log.
+The page sends the text to a local endpoint and shows the repaired document next to the parser log.
 
 **Technologies:** Python, Flask, Flask-CORS, plain JavaScript, HTML and CSS.
 
